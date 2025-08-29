@@ -1,0 +1,8 @@
+body { font-family: sans-serif; margin: 20px; }
+h1 { font-size: 22px; margin-bottom: 10px; }
+.container { display: flex; gap: 20px; }
+.current-day { border: 1px solid #ccc; padding: 10px; width: 200px; }
+.month { display: grid; grid-template-columns: repeat(7, 1fr); gap: 4px; flex:1; }
+.day { border: 1px solid #ccc; padding: 6px; text-align: center; cursor: pointer; }
+.day.selected { border: 2px solid red; font-weight: bold; }
+.weekday { font-size: 0.8em; color: #555; }
